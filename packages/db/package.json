@@ -1,0 +1,29 @@
+{
+  "name": "@repo/db",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "tsc",
+    "generate": "prisma generate"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    }
+  },
+  "dependencies": {
+    "@prisma/client": "5.20.0",
+  "@prisma/adapter-pg": "5.20.0",
+    "pg": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.16.0",
+    "prisma": "5.20.0",
+    "typescript": "5.9.2"
+  }
+}

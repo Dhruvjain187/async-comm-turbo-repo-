@@ -13,6 +13,10 @@
     "check-types": {
       "dependsOn": ["^check-types"]
     },
+    "generate": {                          // ← Add this block
+      "dependsOn": ["^generate"],
+      "outputs": ["prisma/generated/**", "node_modules/@prisma/client/**"]
+    },
     "dev": {
       "cache": false,
       "persistent": true

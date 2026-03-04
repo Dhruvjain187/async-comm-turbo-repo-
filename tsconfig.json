@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+    //   "@repo/db": ["packages/db/src"],
+    //   "@repo/db/*": ["packages/db/src/*"]
+  "@repo/db": ["packages/db/dist"],
+  "@repo/db/*": ["packages/db/dist/*"]
+
+    }
+  }
+}

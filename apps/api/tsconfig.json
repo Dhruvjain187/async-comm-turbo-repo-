@@ -1,0 +1,42 @@
+// // {
+// //   "extends": "../../tsconfig.json",
+// //   "compilerOptions": {
+// //     "outDir": "./dist",
+// //     "module": "commonjs",
+// //     "target": "ES2021",
+// //     "experimentalDecorators": true,
+// //     "emitDecoratorMetadata": true,
+// //     "strict": true
+// //   },
+// //   "include": ["src/**/*"]
+// // }
+
+
+// {
+//   "extends": "../../tsconfig.json",
+//   "compilerOptions": {
+//     "outDir": "./dist",
+//     "rootDir": "./src",
+//     "module": "commonjs",
+//     "target": "ES2021",
+//     "experimentalDecorators": true,
+//     "emitDecoratorMetadata": true,
+//     "strict": true
+//   },
+//   "include": ["src/**/*"]
+// }
+
+
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "module": "commonjs",
+    "target": "ES2021",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strict": true
+  },
+  "include": ["src/**/*"]
+}

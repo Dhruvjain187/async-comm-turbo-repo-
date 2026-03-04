@@ -1,0 +1,18 @@
+{
+  "extends": "@repo/typescript-config/base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    // "module": "esnext",                    // override
+    // "moduleResolution": "bundler",         // override – allows extensionless imports
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "baseUrl": ".",
+    "paths": {
+      "@prisma/generated": ["./prisma/generated/client/client"]
+    }
+  },
+  "include": [
+    "src",
+    "prisma/generated/client/**/*.ts"
+  ]
+}

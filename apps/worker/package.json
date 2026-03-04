@@ -1,0 +1,27 @@
+{
+  "name": "worker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "devv": "ts-node-dev --respawn --transpile-only --watch src src/main.ts",
+    "publish": "ts-node src/test/test-publisher.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/amqplib": "^0.10.8",
+    "@types/node": "^25.3.2",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@nestjs/axios": "^4.0.1",
+    "@repo/db": "*",
+    "@nestjs/config": "^4.0.3",
+    "amqplib": "^0.10.9",
+    "playwright": "^1.58.2"
+  }
+}
